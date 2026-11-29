@@ -12,27 +12,42 @@ I'm still a beginner, so what you see here is my real level — small projects, 
 <tr>
 <td>
 
-### [🏦 Mini Bank System](https://github.com/ChroquiMohammed/Mini-Bank-System) `Python`
+### [🏦 Mini Bank System](https://github.com/ChroquiMohammed/Mini-Bank-System)
 
 My first Python project — create accounts, deposit, withdraw and check balance from a simple terminal menu. Built with classes, objects and loops while learning OOP.
 
 </td>
-</tr>
-<tr>
-<td>
+<td align="right" valign="top">
 
-### [🛒 Marketplace — Lions Geek](https://github.com/SARAH-ACHAHOUI/SARAH-ACHAHOUI) `HTML · CSS · Tailwind`
-
-A team marketplace project I'm building with my promo — product listings, categories and pages, built step by step together.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </td>
 </tr>
 <tr>
 <td>
 
-### [🗣️ Sawti — صوتي](https://github.com/ChroquiMohammed/Mohammed_Chroqui_Final_Project) `HTML · CSS · Tailwind`
+### [🛒 Marketplace — Lions Geek](https://github.com/SARAH-ACHAHOUI/SARAH-ACHAHOUI)
+
+A team marketplace project I'm building with my promo — product listings, categories and pages, built step by step together.
+
+</td>
+<td align="right" valign="top">
+
+![HTML CSS Tailwind](https://img.shields.io/badge/HTML_%C2%B7_CSS_%C2%B7_Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### [🗣️ Sawti — صوتي](https://github.com/ChroquiMohammed/Mohammed_Chroqui_Final_Project)
 
 A website for reporting forced marriage of minors — "On a dit oui à sa place." A letter form, a wall of anonymous voices, and the real help numbers, all in one place.
+
+</td>
+<td align="right" valign="top">
+
+![HTML CSS Tailwind](https://img.shields.io/badge/HTML_%C2%B7_CSS_%C2%B7_Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 </td>
 </tr>
@@ -44,7 +59,7 @@ A website for reporting forced marriage of minors — "On a dit oui à sa place.
 <tr>
 <td>
 
-**✓ DONE**
+![DONE](https://img.shields.io/badge/%E2%9C%93_DONE-2EA043?style=for-the-badge)
 
 ### HTML & CSS
 
@@ -53,7 +68,7 @@ A website for reporting forced marriage of minors — "On a dit oui à sa place.
 </td>
 <td>
 
-**• LEARNING NOW**
+![LEARNING NOW](https://img.shields.io/badge/%E2%80%A2_LEARNING_NOW-E3B341?style=for-the-badge)
 
 ### Python
 
@@ -62,7 +77,7 @@ For backend — basics done, practising with small projects
 </td>
 <td>
 
-**NEXT**
+![NEXT](https://img.shields.io/badge/NEXT-6E7681?style=for-the-badge)
 
 ### JavaScript
 
@@ -89,20 +104,26 @@ To make my pages interactive
 
 ### Mohammed's GitHub Stats
 
-- ⭐ Total stars earned: **0**
-- 🔄 Contributions (last year): **82**
-- 📚 Public repositories: **17**
-- 👥 Followers: **1**
-- 🌱 Current streak: **learning**
+| | |
+|---|---:|
+| ⭐ Total stars earned | **0** |
+| 🔄 Contributions (last year) | **82** |
+| 📚 Public repositories | **17** |
+| 👥 Followers | **1** |
+| 🌱 Current streak | **learning** |
 
 </td>
 <td>
 
 ### Most Used Languages
 
-- 🟠 HTML — **62%**
-- 🟣 CSS — **26%**
-- 🔵 Python — **12%**
+🟠🟠🟠🟠🟠🟠🟠🟠🟠🟠🟠🟠🟣🟣🟣🟣🟣🔵🔵
+
+| | |
+|---|---:|
+| 🟠 HTML | **62%** |
+| 🟣 CSS | **26%** |
+| 🔵 Python | **12%** |
 
 Mostly HTML & CSS so far — Python is growing with every new project.
 

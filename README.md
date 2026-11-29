@@ -8,18 +8,69 @@ I'm still a beginner, so what you see here is my real level — small projects, 
 
 ## 🚀 What I'm building
 
-| Project | |
-|---|---|
-| **🏦 Mini Bank System** — *Python* | My first Python project — create accounts, deposit, withdraw and check balance from a simple terminal menu. Built with classes, objects and loops while learning OOP. |
-| **🛒 Marketplace — Lions Geek** — *HTML · CSS · Tailwind* | A team marketplace project I'm building with my promo — product listings, categories and pages, built step by step together. |
-| **🗣️ Sawti — صوتي** — *HTML · CSS · Tailwind* | A website for reporting forced marriage of minors — "On a dit oui à sa place." A letter form, a wall of anonymous voices, and the real help numbers, all in one place. |
+<table>
+<tr>
+<td>
+
+### [🏦 Mini Bank System](https://github.com/ChroquiMohammed/Mini-Bank-System) `Python`
+
+My first Python project — create accounts, deposit, withdraw and check balance from a simple terminal menu. Built with classes, objects and loops while learning OOP.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### [🛒 Marketplace — Lions Geek](https://github.com/SARAH-ACHAHOUI/SARAH-ACHAHOUI) `HTML · CSS · Tailwind`
+
+A team marketplace project I'm building with my promo — product listings, categories and pages, built step by step together.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### [🗣️ Sawti — صوتي](https://github.com/ChroquiMohammed/Mohammed_Chroqui_Final_Project) `HTML · CSS · Tailwind`
+
+A website for reporting forced marriage of minors — "On a dit oui à sa place." A letter form, a wall of anonymous voices, and the real help numbers, all in one place.
+
+</td>
+</tr>
+</table>
 
 ## 🗺️ My learning path
 
-| ✓ DONE | • LEARNING NOW | NEXT |
-|---|---|---|
-| **HTML & CSS** | **Python** | **JavaScript** |
-| 17 repos of pages & practice projects | For backend — basics done, practising with small projects | To make my pages interactive |
+<table>
+<tr>
+<td>
+
+**✓ DONE**
+
+### HTML & CSS
+
+17 repos of pages & practice projects
+
+</td>
+<td>
+
+**• LEARNING NOW**
+
+### Python
+
+For backend — basics done, practising with small projects
+
+</td>
+<td>
+
+**NEXT**
+
+### JavaScript
+
+To make my pages interactive
+
+</td>
+</tr>
+</table>
 
 ## 🧰 Tools I'm learning with
 
@@ -32,8 +83,32 @@ I'm still a beginner, so what you see here is my real level — small projects, 
 
 ## 📊 My GitHub stats
 
-![Mohammed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChroquiMohammed&show_icons=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChroquiMohammed&layout=compact&theme=dark)
+<table>
+<tr>
+<td>
+
+### Mohammed's GitHub Stats
+
+- ⭐ Total stars earned: **0**
+- 🔄 Contributions (last year): **82**
+- 📚 Public repositories: **17**
+- 👥 Followers: **1**
+- 🌱 Current streak: **learning**
+
+</td>
+<td>
+
+### Most Used Languages
+
+- 🟠 HTML — **62%**
+- 🟣 CSS — **26%**
+- 🔵 Python — **12%**
+
+Mostly HTML & CSS so far — Python is growing with every new project.
+
+</td>
+</tr>
+</table>
 
 ---
 

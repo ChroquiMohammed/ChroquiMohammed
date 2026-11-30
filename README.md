@@ -24,14 +24,9 @@ I'm a beginner, learning in public — I share everything I build here, step by 
 
 ## 🌱 What I'm learning
 
-✅ **HTML & CSS** — done, 17 repos of pages & practice projects
-`██████████ 100%`
-│
-🔶 **Python** — learning now, for backend
-`██░░░░░░░░ 20%`
-│
-⏭️ **JavaScript** — next, to make my pages interactive
-`░░░░░░░░░░ 0%`
+- ✅ **HTML & CSS** — done, 17 repos of pages & practice projects
+- 🔶 **Python** — learning now, for backend (20%)
+- ⏭️ **JavaScript** — next, to make my pages interactive
 
 ## 🛠️ Tools
 

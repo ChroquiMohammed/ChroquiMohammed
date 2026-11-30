@@ -1,43 +1,42 @@
-<h1>Hi, I'm Mohammed 👋</h1>
+<div align="center">
 
-**Front-end developer in training** — HTML & CSS, learning in public.
+# Hi, I'm Mohammed 👋
 
-I started coding a few months ago and I share everything I build here, step by step. I began with **HTML & CSS** because it's the first thing a user sees. Now I'm learning **Python** for the backend — and **JavaScript** is next.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Front-end+developer+in+training;Learning+Python+for+backend;JavaScript+is+next)](https://git.io/typing-svg)
 
-<sub>I'm still a beginner, so what you see here is my real level — small projects, lots of practice, and getting a little better every week.</sub>
+I'm a beginner, learning in public — I share everything I build here, step by step.
 
-## 🚀 What I'm building
+</div>
 
-| | Project | |
-|:-:|:--|:--|
-| 🏦 | **Mini Bank System**<br><sub>My first Python project — create accounts, deposit, withdraw and check balance from a simple terminal menu. Built with classes, objects and loops while learning OOP.</sub> | `Python` |
-| 🛒 | **Marketplace — Lions Geek**<br><sub>A team marketplace project I'm building with my promo — product listings, categories and pages, built step by step together.</sub> | `HTML · CSS · Tailwind` |
-| 🗣️ | **Sawti — صوتي**<br><sub>A website for reporting forced marriage of minors — "On a dit oui à sa place." A letter form, a wall of anonymous voices, and the real help numbers, all in one place.</sub> | `HTML · CSS · Tailwind` |
+## 🚀 My projects
 
-## 🛣️ My learning path
+[![Mini Bank System](https://github-readme-stats.vercel.app/api/pin/?username=ChroquiMohammed&repo=Mini-Bank-System&theme=dark)](https://github.com/ChroquiMohammed/Mini-Bank-System)
+[![Marketplace — Lions Geek](https://github-readme-stats.vercel.app/api/pin/?username=SARAH-ACHAHOUI&repo=SARAH-ACHAHOUI&theme=dark)](https://github.com/SARAH-ACHAHOUI/SARAH-ACHAHOUI)
 
-| ✅ DONE | 🟠 LEARNING NOW | ⏭️ NEXT |
-|:--|:--|:--|
-| **HTML & CSS**<br><sub>17 repos of pages & practice projects</sub> | **Python**<br><sub>For backend — basics done, practising with small projects</sub> | **JavaScript**<br><sub>To make my pages interactive</sub> |
+**🗣️ Sawti — صوti** — a website for reporting forced marriage of minors, built with HTML, CSS and Tailwind.
 
-## 🧰 Tools I'm learning with
+[![Sawti](https://github-readme-stats.vercel.app/api/pin/?username=ChroquiMohammed&repo=Mohammed_Chroqui_Final_Project&theme=dark)](https://github.com/ChroquiMohammed/Mohammed_Chroqui_Final_Project)
+
+## 🌱 What I'm learning
+
+- ✅ **HTML & CSS** — done, 17 repos of pages & practice projects
+- 🔶 **Python** — learning now, for backend
+- ⏭️ **JavaScript** — next, to make my pages interactive
+
+## 🛠️ Tools
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📊 My GitHub stats
 
-<p>
-  <img height="170" alt="Mohammed's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ChroquiMohammed&show_icons=true&theme=dark&hide_rank=true&custom_title=Mohammed%27s%20GitHub%20Stats" />
-  <img height="170" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChroquiMohammed&layout=compact&langs_count=3&theme=dark" />
-</p>
-
-<sub>Mostly HTML & CSS so far — Python is growing with every new project.</sub>
+![Mohammed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChroquiMohammed&show_icons=true&theme=dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChroquiMohammed&layout=compact&theme=dark)
 
 ---
 
-<sub>I'm still learning, so any feedback on my code is welcome 🙂 — and if you want to see what I'm working on, my pinned projects are just below.</sub>
+I'm still learning, so any feedback is welcome 🙂

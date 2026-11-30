@@ -13,7 +13,7 @@ I'm a beginner, learning in public — I share everything I build here, step by 
 [![Mini Bank System](https://github-readme-stats.vercel.app/api/pin/?username=ChroquiMohammed&repo=Mini-Bank-System&theme=dark)](https://github.com/ChroquiMohammed/Mini-Bank-System)
 [![Marketplace — Lions Geek](https://github-readme-stats.vercel.app/api/pin/?username=SARAH-ACHAHOUI&repo=SARAH-ACHAHOUI&theme=dark)](https://github.com/SARAH-ACHAHOUI/SARAH-ACHAHOUI)
 
-**🗣️ Sawti — صوti** — a website for reporting forced marriage of minors, built with HTML, CSS and Tailwind.
+**🗣️ Sawti — صوتي** — a website for reporting forced marriage of minors, built with HTML, CSS and Tailwind.
 
 [![Sawti](https://github-readme-stats.vercel.app/api/pin/?username=ChroquiMohammed&repo=Mohammed_Chroqui_Final_Project&theme=dark)](https://github.com/ChroquiMohammed/Mohammed_Chroqui_Final_Project)
 

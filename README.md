@@ -10,7 +10,10 @@ I'm a beginner, learning in public — I share everything I build here, step by 
 
 ## 🚀 My projects
 
+**🏦 Mini Bank System** — my first Python project, a small bank system with accounts, deposits, withdrawals and history, built with classes, objects and loops while learning OOP.
+
 [![Mini Bank System](https://github-readme-stats.vercel.app/api/pin/?username=ChroquiMohammed&repo=Mini-Bank-System&theme=dark)](https://github.com/ChroquiMohammed/Mini-Bank-System)
+
 **🛒 Marketplace — Lions Geek** — a team marketplace project I'm building with my promo — product listings, categories and pages, built step by step together.
 
 [![Marketplace — Lions Geek](https://github-readme-stats.vercel.app/api/pin/?username=SARAH-ACHAHOUI&repo=SARAH-ACHAHOUI&theme=dark)](https://github.com/SARAH-ACHAHOUI/SARAH-ACHAHOUI)
